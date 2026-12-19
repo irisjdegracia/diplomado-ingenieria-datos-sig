@@ -1,0 +1,10 @@
+# Archivos del sistema y de Python
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos y credenciales que no se publican
+.env
+*.env
+datos_prueba/
