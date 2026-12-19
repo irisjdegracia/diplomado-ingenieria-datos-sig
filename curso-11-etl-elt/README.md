@@ -34,15 +34,15 @@ Facilitador: Samuel Díaz Correa.
 |---|---|---|
 | **No. 1 · Pipeline ETL/ELT multifuente** (20 %) | Código en Git | [etl_hidrodatos.py](etl_hidrodatos.py), [sql/](sql) · notebook, sección 4 |
 | | Diagrama de flujo y mapeo de transformaciones | Cuaderno, págs. 9 y 10 |
-| | Tabla de idempotencia y simulación de errores | Cuaderno, pág. 11 · notebook, secciones 4.1 y 7 |
-| | Capturas de las tablas Bronze, Silver y Gold | Notebook, sección 4 (salidas al ejecutarlo en Colab) |
+| | Tabla de idempotencia y simulación de errores | Cuaderno, pág. 11 · capturas [5](capturas/05_simulacion_errores_lab1.jpg) y [11](capturas/11_prueba_idempotencia.jpg) |
+| | Capturas de las tablas Bronze, Silver y Gold | Capturas [2](capturas/02_corrida_completa_y_gold_lluvia.jpg), [3](capturas/03_gold_disponibilidad_activos.jpg), [4](capturas/04_mapa_lluvia_por_subcuenca.jpg) y [10](capturas/10_linaje_y_fallas_lab3.jpg) |
 | **No. 2 · Validación y calidad de datos** (20 %) | Matriz de reglas | Cuaderno, pág. 14 |
 | | Código de validación | [validaciones_calidad.py](validaciones_calidad.py) · notebook, sección 5 |
-| | Tabla de cuarentena y validaciones geoespaciales | Cuaderno, pág. 15 · notebook, sección 5.2 |
-| | Reporte de calidad con la decisión sobre el lote | Cuaderno, pág. 16 · notebook, sección 5.2 |
-| **No. 3 · Orquestación y monitoreo** (20 %) | DAG, reintentos, auditoría y alertas | [dags/hidrodatos_diario.py](dags/hidrodatos_diario.py) · cuaderno, págs. 19–21 |
+| | Tabla de cuarentena y validaciones geoespaciales | Cuaderno, pág. 15 · capturas [7](capturas/07_reporte_calidad_y_cuarentena.jpg) y [8](capturas/08_validacion_geoespacial.jpg) |
+| | Reporte de calidad con la decisión sobre el lote | Cuaderno, pág. 16 · capturas [6](capturas/06_actividad_2_1_y_reporte_calidad.jpg) y [7](capturas/07_reporte_calidad_y_cuarentena.jpg) |
+| **No. 3 · Orquestación y monitoreo** (20 %) | DAG, reintentos, auditoría y alertas | [dags/hidrodatos_diario.py](dags/hidrodatos_diario.py) · cuaderno, págs. 19–21 · capturas [9](capturas/09_auditoria_y_metricas.jpg) y [10](capturas/10_linaje_y_fallas_lab3.jpg) |
 
-Los números del cuaderno (por ejemplo, 11 626 lecturas) salieron de una corrida con los datos de prueba. Con los datos del curso las cifras cambian; las capturas para entregar son las que da el notebook al ejecutarlo.
+Las [capturas](capturas) son de la ejecución completa del notebook en Google Colab con los datos de prueba (19 de diciembre de 2026). Con los datos del curso las cifras cambian.
 
 ## Cómo ejecutarlo
 
