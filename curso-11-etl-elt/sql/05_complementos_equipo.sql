@@ -6,6 +6,7 @@
 --   quarantine.estaciones_rechazadas   estaciones que incumplen R9 (fuera de la cuenca o en (0,0))
 --   psql -d hidrodatos -f sql/05_complementos_equipo.sql
 -- =====================================================================
+SET client_min_messages = warning;
 DROP SCHEMA IF EXISTS staging CASCADE;
 CREATE SCHEMA staging;
 COMMENT ON SCHEMA staging IS 'Lecturas válidas y capas reparadas de cada lote, listas para Silver (las tablas las crea el pipeline).';

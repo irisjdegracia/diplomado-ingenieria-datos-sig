@@ -225,7 +225,10 @@ def enviar_a_cuarentena(rechazados, run_id, tabla="lecturas_rechazadas"):
         if rechazados is None or rechazados.empty:
             return 0
         tecnicas = [c for c in rechazados.columns if c in ("_regla", "_motivo")]
-        filas = [{"reg": json.dumps({k: v for k, v in r.items() if k not in tecnicas}, ensure_ascii=False, default=str),
+        def limpio(v):                                         # NaN/NaT no son JSON válido → null
+            return None if (not isinstance(v, (list, dict)) and pd.isna(v)) else v
+        filas = [{"reg": json.dumps({k: limpio(v) for k, v in r.items() if k not in tecnicas},
+                                    ensure_ascii=False, default=str),
                   "regla": r["_regla"], "motivo": r["_motivo"], "run": run_id}
                  for r in rechazados.to_dict(orient="records")]
         if tabla == "lecturas_rechazadas":
