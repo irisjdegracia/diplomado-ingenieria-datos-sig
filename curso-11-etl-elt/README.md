@@ -46,7 +46,7 @@ Los números del cuaderno (por ejemplo, 11 626 lecturas) salieron de una corrida
 
 ## Cómo ejecutarlo
 
-**En Colab (recomendado).** Copie esta carpeta a su Drive (`MyDrive/Diplomado/curso11`), abra el notebook y ejecute las celdas en orden. Si no tiene la carpeta del curso, ponga `USAR_DATOS_DE_PRUEBA = True` en la primera celda: el notebook genera datos de prueba con errores sembrados.
+**En Colab (recomendado).** [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/irisjdegracia/diplomado-ingenieria-datos-sig/blob/main/curso-11-etl-elt/hidrodatos_curso11.ipynb) y elija **Entorno de ejecución → Ejecutar todas**. El notebook baja el código de este repositorio y genera datos de prueba con errores sembrados; no necesita Drive. Para usar la carpeta del curso, cópiela a Drive y ponga `USAR_DRIVE = True` en la primera celda.
 
 **En una computadora con PostgreSQL y PostGIS:**
 
