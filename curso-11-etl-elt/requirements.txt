@@ -1,0 +1,12 @@
+# Curso 11 · pipeline HidroDatos (Python 3.10 o superior)
+pandas>=2.0
+geopandas>=1.0
+shapely>=2.0
+pyogrio
+sqlalchemy>=2.0
+psycopg2-binary
+geoalchemy2
+requests
+pandera>=0.20
+python-dotenv
+# Solo para el DAG (Laboratorio No. 3): apache-airflow>=2.4 y pendulum, que se instalan con Airflow

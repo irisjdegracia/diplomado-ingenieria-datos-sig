@@ -8,3 +8,6 @@ __pycache__/
 .env
 *.env
 datos_prueba/
+
+# Reportes de calidad generados al correr el pipeline
+reportes/
