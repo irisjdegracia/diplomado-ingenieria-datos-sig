@@ -19,8 +19,8 @@ Los datos pasan por una arquitectura **Bronze → Silver → Gold** y terminan e
 | Curso | Tema | Contenido |
 |---|---|---|
 | [Curso 10](curso-10-gobierno-de-datos/) | Gobierno de Datos y Arquitectura de Información (políticas, linaje y seguridad) | Cuaderno de trabajo completado |
-| [Curso 11](curso-11-etl-elt/) | Procesos Avanzados ETL y ELT | Cuaderno de trabajo completado y notebook del pipeline |
+| [Curso 11](curso-11-etl-elt/) | Procesos Avanzados ETL y ELT | Cuaderno de trabajo completado y pipeline con corrida local en PowerShell |
 
 ## Herramientas
 
-Python (pandas, GeoPandas, SQLAlchemy), PostgreSQL con PostGIS, Google Colab y Apache Airflow.
+Python (pandas, GeoPandas, SQLAlchemy), PostgreSQL con PostGIS, Apache Airflow y Windows PowerShell.

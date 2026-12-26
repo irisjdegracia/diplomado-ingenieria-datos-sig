@@ -11,3 +11,8 @@ datos_prueba/
 
 # Reportes de calidad generados al correr el pipeline
 reportes/
+
+# Copias temporales que crea pruebas/corrida_completa.py
+curso-11-etl-elt/tmp_sin_activos/
+curso-11-etl-elt/tmp_activos_v2/
+curso-11-etl-elt/resultados.json

@@ -75,7 +75,13 @@ def preparar_tipos(df):
             df[c] = None
     df["estacion_id"] = df["estacion_id"].where(~_es_nulo(df["estacion_id"])).astype("object").str.strip()
     ts_txt = df["ts"].where(~_es_nulo(df["ts"])).astype("object")
-    df["ts"] = pd.to_datetime(ts_txt, errors="coerce", format="%Y-%m-%dT%H:%M:%S")
+    # ISO 8601 con «T» o con espacio, con o sin segundos; dd/mm/aaaa y otros formatos quedan vacíos (R5)
+    ts = pd.Series(pd.NaT, index=df.index, dtype="datetime64[ns]")
+    for formato in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M", "%Y-%m-%d %H:%M"):
+        falta = ts.isna() & ts_txt.notna()
+        if falta.any():
+            ts[falta] = pd.to_datetime(ts_txt[falta], errors="coerce", format=formato)
+    df["ts"] = ts
     for c in ["lluvia_mm", "nivel_m", "temp_c"]:
         df[c] = pd.to_numeric(df[c].where(~_es_nulo(df[c])), errors="coerce").astype(float)
     return df

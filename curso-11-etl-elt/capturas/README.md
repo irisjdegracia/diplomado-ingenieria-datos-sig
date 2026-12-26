@@ -1,4 +1,6 @@
-# Capturas de la ejecución en Google Colab
+# Capturas de la versión anterior (Google Colab, datos de prueba)
+
+> Estas capturas son de la primera versión, que corría en Google Colab con datos de prueba. En la ACP no se usa Colab: la corrida vigente es local en Windows PowerShell con los datos del curso ([ejecutar_local.ps1](../ejecutar_local.ps1)), y sus cifras están en el [README del curso](../README.md) y en el cuaderno. Las cifras de estas capturas no coinciden con las del cuaderno.
 
 Ejecución completa del notebook [hidrodatos_curso11.ipynb](../hidrodatos_curso11.ipynb) en Google Colab el 19 de diciembre de 2026, con los datos de prueba (`pruebas/generar_datos_prueba.py`). Las 21 celdas de código terminaron sin errores.
 
