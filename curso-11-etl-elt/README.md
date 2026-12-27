@@ -110,4 +110,4 @@ Facilitador: Samuel Díaz Correa.
 | | Reporte de calidad con la decisión sobre el lote | Cuaderno, pág. 16 · `reportes/` |
 | **No. 3 · Orquestación y monitoreo** (20 %) | DAG, reintentos, auditoría y alertas | [dags/hidrodatos_diario.py](dags/hidrodatos_diario.py) · cuaderno, págs. 19–21 · `etl_control.auditoria_ejecucion` |
 
-Las [capturas](capturas) son de la versión anterior en Google Colab con datos de prueba (19 de diciembre de 2026). Las cifras válidas son las de esta página y del cuaderno, que salen de la corrida local con los datos del curso.
+Las [capturas](capturas) muestran la corrida local en Windows PowerShell con los datos del curso (26 de diciembre de 2026).
